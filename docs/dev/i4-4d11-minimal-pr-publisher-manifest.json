@@ -29,7 +29,13 @@
       "implementation scope coverage marker",
       "parent child materialization",
       "canonical API full_name / rename alias resolution"
-    ]
+    ],
+    "current_sha256": {
+      ".claude/skills/open-pr/SKILL.md": "83cf2951fc098c0d7252ca3e0a68e42b658e16931944b587099d14c20a32a566",
+      ".claude/skills/open-pr/scripts/open_pr.py": "4da7dab54f767692c0b7e5d171c075dfb73352f10202c788251806111bcc8f84",
+      ".claude/skills/open-pr/scripts/validate_pr_body.py": "a6779de4acd3b55b20cce6957e13454bf22ee15dbf52ef545a17e0f6a599c63e"
+    },
+    "current_evaluator_blob_sha1": "46fd6f1be45b02f2933ded00106bcb7506962871"
   },
   "reused_unchanged": {
     ".claude/skills/open-pr/scripts/validate_pr_body.py": "9ab611caea3b006132d53782d08670ee978bf923"
